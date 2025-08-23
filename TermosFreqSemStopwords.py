@@ -29,5 +29,5 @@ for p in words:
 
 frequencia = Counter(sem_stops)
 top_words = frequencia.most_common(5)   # nao retorna um dicionario com chaves:valores
-print("\nOs que mais se repetem!")
+print("\nAs Topwords apos filtrar e remover as Stopwords:")
 print(f"\n{top_words}")

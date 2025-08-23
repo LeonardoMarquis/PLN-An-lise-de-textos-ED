@@ -1,4 +1,5 @@
 #------ABERTURA DE ARQUIVO E GOOGLE TRANSLATE-----------------------
+# funciona com dificuldade!
 from deep_translator import GoogleTranslator
 
 

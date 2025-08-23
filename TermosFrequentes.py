@@ -1,5 +1,4 @@
 
-
 # so pega as top words
 
 import re  # para arrumar expressoea regulares
@@ -8,7 +7,6 @@ from collections import Counter
 texto = str(input("Texto: "))
 
 texto = texto.lower()
-
 words = re.findall(r'\w+', texto)
 # o re.findall extrai as palavras, se colocar '\w'
 # numeros se xolocar '\d+', do texto, e retorna uma lista bonitinhas
@@ -21,6 +19,7 @@ frequencia = Counter(words)
 
 top_words = frequencia.most_common(4)
 
-print(top_words)
+print("\nAs TOPWORDS do Texto:")
+print(f"\n{top_words}")
 
 

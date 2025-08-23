@@ -34,5 +34,8 @@ for i in frequecia:
                                     # hapax legomenon! e logo crio um novo dicionario com eleas dentro, a chave e o valor da chave!
         hapax_legomenon.update({i:frequecia[i]}) 
 
+print("\nA Frequencia de cada palavra, sem as Stopwords:")
 print(f"\n{frequecia}")
-print(f"\n\n{hapax_legomenon}")
+
+print("\nApenas as Hapax Legomenon:")
+print(f"\n{hapax_legomenon}")
